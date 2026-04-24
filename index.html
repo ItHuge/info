@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>机械信息展示</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            important: true,
+            theme: {
+                extend: {
+                    colors: {
+                        'table-gray': '#F3F4F6',
+                        'border-gray': '#D1D5DB',
+                        'text-primary': '#374151'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white min-h-screen flex items-center justify-center p-4">
+    <div class="w-full max-w-3xl">
+        <div class="text-center mb-8">
+            <h1 class="text-3xl font-bold text-text-primary mb-2">机械信息展示</h1>
+            <p class="text-gray-500 text-sm">Machinery Information Display</p>
+        </div>
+
+        <div class="bg-white shadow-lg rounded-lg overflow-hidden border border-border-gray">
+            <table class="w-full">
+                <thead>
+                    <tr class="bg-table-gray border-b-2 border-border-gray">
+                        <th class="px-6 py-4 text-left text-sm font-semibold text-text-primary w-1/3">信息项</th>
+                        <th class="px-6 py-4 text-left text-sm font-semibold text-text-primary">详细信息</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-border-gray">
+                    <tr class="hover:bg-gray-50 transition-colors">
+                        <td class="px-6 py-4 text-sm font-medium text-gray-600">系统环保编码</td>
+                        <td class="px-6 py-4 text-sm text-text-primary">3-GBC36947</td>
+                    </tr>
+                    <tr class="hover:bg-gray-50 transition-colors">
+                        <td class="px-6 py-4 text-sm font-medium text-gray-600">机械产品名称</td>
+                        <td class="px-6 py-4 text-sm text-text-primary">山推压路机</td>
+                    </tr>
+                    <tr class="hover:bg-gray-50 transition-colors">
+                        <td class="px-6 py-4 text-sm font-medium text-gray-600">机械类型</td>
+                        <td class="px-6 py-4 text-sm text-text-primary">压路机</td>
+                    </tr>
+                    <tr class="hover:bg-gray-50 transition-colors">
+                        <td class="px-6 py-4 text-sm font-medium text-gray-600">机械制造企业</td>
+                        <td class="px-6 py-4 text-sm text-text-primary">山推工程机械股份有限公司</td>
+                    </tr>
+                    <tr class="hover:bg-gray-50 transition-colors">
+                        <td class="px-6 py-4 text-sm font-medium text-gray-600">机械出厂日期</td>
+                        <td class="px-6 py-4 text-sm text-text-primary">2018-09</td>
+                    </tr>
+                    <tr class="hover:bg-gray-50 transition-colors">
+                        <td class="px-6 py-4 text-sm font-medium text-gray-600">规格型号</td>
+                        <td class="px-6 py-4 text-sm text-text-primary">SR22M</td>
+                    </tr>
+                    <tr class="hover:bg-gray-50 transition-colors">
+                        <td class="px-6 py-4 text-sm font-medium text-gray-600">产品识别代码（PIN）</td>
+                        <td class="px-6 py-4 text-sm text-text-primary">SR22MA120481</td>
+                    </tr>
+                    <tr class="hover:bg-gray-50 transition-colors">
+                        <td class="px-6 py-4 text-sm font-medium text-gray-600">排放阶段</td>
+                        <td class="px-6 py-4 text-sm text-text-primary">国Ⅲ</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
